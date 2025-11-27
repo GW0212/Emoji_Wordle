@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emoji Wordle - 이모지 추리 게임</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/x-icon" href="favicon.ico" />
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <h1>Emoji Wordle</h1>
+      <p class="tagline">이모지로 맞히는 영화 · 드라마 · 애니 퀴즈</p>
+    </header>
+
+    <main class="game-area">
+      <section class="emoji-section">
+        <div class="emoji-card">
+          <div id="category" class="category-pill">카테고리: 영화</div>
+          <div id="emojiDisplay" class="emoji-display">🕷️🕸️🔴🔵</div>
+        </div>
+      </section>
+
+      <section class="hint-section">
+        <button id="hintButton" class="primary-btn">힌트 보기 💡</button>
+        <p id="hintText" class="hint-text">힌트 버튼을 눌러보세요.</p>
+      </section>
+
+      <section class="input-section">
+        <label for="answerInput" class="input-label">정답 입력</label>
+        <div class="input-row">
+          <input
+            id="answerInput"
+            type="text"
+            autocomplete="off"
+            placeholder="영화, 드라마, 애니 제목을 입력하세요"
+          />
+          <button id="submitButton" class="primary-btn">정답!</button>
+        </div>
+      </section>
+
+      <section class="feedback-section">
+        <p id="feedback" class="feedback"></p>
+      </section>
+
+      <section class="stats-section">
+        <div class="stat-item">문제 번호: <span id="puzzleCount">1</span></div>
+        <div class="stat-item">정답 시도: <span id="attempts">0</span></div>
+        <div class="stat-item">맞춘 정답: <span id="streak">0</span></div>
+        <div class="stat-item">최대로 맞춘 정답 개수: <span id="totalCorrect">0</span></div>
+      </section>
+
+      <section class="actions-section">
+        <button id="skipButton" class="secondary-btn">다른 문제 ❯</button>
+        <button id="retryButton" class="secondary-btn">다시 하기 ↻</button>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <p>같은 문제에서 3회 오답 시 게임 오버입니다.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
